@@ -1,0 +1,1160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Education Safari</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="icon" href="https://educationsafari.com/assets/favicon/favicon.ico">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/themes/blitzer/jquery-ui.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/themes/blitzer/theme.min.css">
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;800&display=swap" rel="stylesheet">
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="preload" as="style" href="https://educationsafari.com/build/assets/app-cedc3332.css" /><link rel="modulepreload" href="https://educationsafari.com/build/assets/app-41fd92b1.js" /><link rel="stylesheet" href="https://educationsafari.com/build/assets/app-cedc3332.css" /><script type="module" src="https://educationsafari.com/build/assets/app-41fd92b1.js"></script>    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+
+
+
+    <style>
+        .custom-group:hover .custom {
+            display: block;
+        }
+
+        .slide-bg:hover,
+        .slide-bg:focus {
+            box-shadow: inset 14em 0 0 0 var(--hover);
+        }
+
+        .slide-bg {
+            --hover: #0d4d74;
+        }
+
+        .button:active,
+        .button.is-checked {
+            color: white;
+            font-size: 700;
+            border-radius: 6px;
+            box-shadow: 4px;
+            background: rgb(224, 89, 35);
+            background: linear-gradient(81deg, rgba(224, 89, 35, 1) 50%, rgba(250, 176, 146, 1) 100%);
+        }
+
+        .button.is-checked {
+            color: white;
+            text-shadow: 0 -1px hsla(0, 0%, 0%, 0.8);
+        }
+
+        .button:active {
+            box-shadow: inset 0 1px 10px hsla(0, 0%, 0%, 0.8);
+        }
+
+        .element-item {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body class="font-[Lato]">
+    
+    <div class="bg-primary py-2 md:px-6 px-2 hidden sm:block">
+        <div class="2xl:max-w-[1700px] xl:max-w-[1300px] w-full mx-auto md:flex items-center justify-between">
+            <div class="sm:flex items-center sm:justify-center lg:justify-start gap-x-8">
+                <div class="flex items-center justify-center sm:justify-start gap-x-2 text-white">
+                    <i class="ri-time-line"></i>
+                    <p class="text-sm">Mon-Fri 9:00-18:00</p>
+                </div>
+
+                <div class="flex items-center justify-center sm:justify-start gap-x-2 text-white">
+                    <i class="ri-phone-line"></i>
+                    <p>
+                        <a href="tel:+0424640356" class="text-sm">0424 640 356</a>
+
+                    </p>
+                </div>
+
+
+                <div class="flex items-center justify-center sm:justify-start gap-x-2 text-white">
+                    <i class="ri-mail-line"></i>
+                    <p>
+                        <a href="mailto:hr@educationsafari.com" class="text-sm">info@educationsafari.com</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="hidden lg:block">
+                <div class="flex gap-x-4">
+                    <a href="https://www.facebook.com/educationsafari" target="_blank" class="group" title="facebook">
+                        <img class="w-6" src="https://educationsafari.com/assets/facebook.svg" alt="">
+                    </a>
+
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    <nav class="bg-white shadow-md py-2 sm:px-6 hidden xl:block sticky top-0 z-50 animate__animated" id="bignav">
+        <div class="2xl:max-w-[1700px] xl:max-w-[1300px] w-full mx-auto flex items-center justify-between">
+            <a href="index.html">
+                <img class="w-36" id="desktopLogo" src="https://educationsafari.com/assets/logo/logo.png" alt="">
+            </a>
+            <div>
+                <ul class="flex items-center gap-x-8">
+                    <li
+                        class="relative group 2xl:text-lg hover:text-primary  text-primary ">
+                        <a href="index.html" class="flex items-center gap-x-1">
+                            <i class="ri-home-8-fill"></i>
+                            <span> Home</span>
+                        </a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    <li
+                        class="  relative group 2xl:text-lg hover:text-primary ">
+                        <a href="aboutus.html">About Us</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                                        <li
+                        class="group 2xl:text-lg p-2 rounded relative ">
+                        <a href="">
+                            <p class=" flex items-center hover:text-primary">
+                                <span>Services</span>
+                                <i class="ri-arrow-drop-down-fill text-2xl"></i>
+                            </p>
+                        </a>
+                        <ul
+                            class="absolute top-10 text-black cursor-pointer border bg-white  w-56 pb-2 hidden group-hover:block">
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="educationcounseling.html">
+                                        <p>
+                                            Education Counselling
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="admissionassistance.html">
+                                        <p>
+                                            Admission Assistance
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="visaguidance.html">
+                                        <p>
+                                            Visa Guidance
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="predepaturesupport.html">
+                                        <p>
+                                            Pre-Departure Support
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="englishlanguage.html">
+                                        <p>
+                                            English Language
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                    </ul>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="studyabroad.html">Study Abroad</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    
+
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="blogs.html">Blogs</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="gallery.html">Gallery</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="contactus.html">Contact Us</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+                    <li>
+                        <a href="bookingform.html"
+                            class="slide-bg uppercase bg-gradient-to-r from-secondary to-secondary text-center text-black hover:text-white  duration-700 delay-50 transition-all ease-in-out py-4 px-6 rounded-md">
+                            Consult Now
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+
+    
+    <nav class="px-2 xl:hidden bg-white shadow-md py-2 sticky top-0 z-50">
+        <div class="flex items-center justify-between w-full">
+            <a href="index.html">
+                <img class="sm:w-36 w-32" id="mobileLogo" src="https://educationsafari.com/assets/logo/logo.png" alt="">
+            </a>
+            <button class="bg-primary py-1 px-3 rounded-md text-white" onclick="showNavItem()">
+                <i class="ri-menu-fill text-xl"></i>
+            </button>
+        </div>
+        <ul class="pl-2 hidden" id="navItems">
+            <a href="index.html">
+
+                <li
+                    class="text-lg mt-2 flex items-center gap-x-1  text-primary ">
+                    <i class="ri-home-8-fill"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+
+            <a href="aboutus.html">
+                <li class="text-lg mt-2  ">About Us</li>
+            </a>
+
+            <li class="group mt-2 ">
+                <a href="" class="text-lg flex items-center">
+                    <span>Services</span>
+                    <i class="ri-arrow-drop-down-fill text-2xl"></i>
+                </a>
+                <ul class="bg-gray-100 text-black w-full  py-2  rounded  hidden group-hover:block">
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="educationcounseling.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Education Counselling
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="admissionassitance.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Admission Assistance
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="visaguidance.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Visa Guidance
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="predepaturesupport.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Pre-Departure Support
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="englishlanguage.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    English Language
+                                </p>
+
+                            </a>
+
+                        </li>
+                                    </ul>
+            </li>
+
+            <a href="studyabroad.html">
+                <li class="text-lg mt-2  ">Study Abroad</li>
+            </a>
+
+            
+
+            <a href="blogs.html">
+                <li class="text-lg mt-2  ">Blogs</li>
+            </a>
+
+            <a href="gallery.html">
+                <li class="text-lg mt-2  ">Gallery</li>
+            </a>
+
+            <a href="contactus.html">
+                <li class="text-lg mt-2  ">Contact Us</li>
+            </a>
+
+            <a href="bookingform.html">
+                <li
+                    class="mt-2 inline-block slide-bg uppercase bg-gradient-to-r from-secondary to-secondary text-center text-black hover:text-white  duration-700 delay-50 transition-all ease-in-out py-2 px-4 rounded-md">
+                    Consult Now
+                </li>
+            </a>
+        </ul>
+    </nav>
+    
+
+            
+    <div class="swiper swiper-container1">
+        <div class="swiper-wrapper">
+                            <div class="relative swiper-slide">
+                    <img class="w-full h-[12rem] md:h-[36rem] 2xl:h-[46rem] object-cover"
+                        src="images/Australia_bg.jpg" alt="">
+                    <div class="sm:px-10 px-6 absolute bg-gray-900 bg-opacity-75 inset-0 flex items-center">
+                        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto animate__animated mytxt">
+                            <div>
+                                <h3 class="uppercase xl:text-2xl sm:text-lg  text-[#ffff]">
+                                    Study Abroad
+                                </h3>
+                                <div class="mt-4">
+                                    <h1
+                                        class="2xl:text-7xl uppercase xl:text-6xl lg:text-4xl sm:text-3xl text-2xl font-bold text-[#ffff]">
+                                        Study In Australia
+                                    </h1>
+                                    <div class="sm:mt-8 mt-5">
+                                        <a href="studyabroad.html"
+                                            class="slide-bg uppercase bg-gradient-to-r from-primary to-secondary text-center text-white  duration-700 delay-50 transition-all ease-in-out sm:text-base text-[9px] sm:py-2 py-1 px-2 sm:px-6 rounded-md">
+                                            Explore Now
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            <div class="relative swiper-slide">
+                    <img class="w-full h-[12rem] md:h-[36rem] 2xl:h-[46rem] object-cover"
+                        src="images/canada_bg.jpg" alt="">
+                    <div class="sm:px-10 px-6 absolute bg-gray-900 bg-opacity-75 inset-0 flex items-center">
+                        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto animate__animated mytxt">
+                            <div>
+                                <h3 class="uppercase xl:text-2xl sm:text-lg  text-[#ffff]">
+                                    Study Abroad
+                                </h3>
+                                <div class="mt-4">
+                                    <h1
+                                        class="2xl:text-7xl uppercase xl:text-6xl lg:text-4xl sm:text-3xl text-2xl font-bold text-[#ffff]">
+                                        Study In Canada
+                                    </h1>
+                                    <div class="sm:mt-8 mt-5">
+                                        <a href="studyabroad.html"
+                                            class="slide-bg uppercase bg-gradient-to-r from-primary to-secondary text-center text-white  duration-700 delay-50 transition-all ease-in-out sm:text-base text-[9px] sm:py-2 py-1 px-2 sm:px-6 rounded-md">
+                                            Explore Now
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            <div class="relative swiper-slide">
+                    <img class="w-full h-[12rem] md:h-[36rem] 2xl:h-[46rem] object-cover"
+                        src="images/uk_bg.jpg" alt="">
+                    <div class="sm:px-10 px-6 absolute bg-gray-900 bg-opacity-75 inset-0 flex items-center">
+                        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto animate__animated mytxt">
+                            <div>
+                                <h3 class="uppercase xl:text-2xl sm:text-lg  text-[#ffff]">
+                                    Study Abroad
+                                </h3>
+                                <div class="mt-4">
+                                    <h1
+                                        class="2xl:text-7xl uppercase xl:text-6xl lg:text-4xl sm:text-3xl text-2xl font-bold text-[#ffff]">
+                                        Study In United Kingdom
+                                    </h1>
+                                    <div class="sm:mt-8 mt-5">
+                                        <a href="studyabroad.html"
+                                            class="slide-bg uppercase bg-gradient-to-r from-primary to-secondary text-center text-white  duration-700 delay-50 transition-all ease-in-out sm:text-base text-[9px] sm:py-2 py-1 px-2 sm:px-6 rounded-md">
+                                            Explore Now
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+        <div class="swiper-pagination"></div>
+    </div>
+    
+
+    
+    <div class="sm:px-10 px-6 bg-[#f5f5f5] py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto grid md:grid-cols-5 items-center gap-8">
+            <div class="md:order-1 order-2 md:col-span-3">
+                <h1 class="text-primary">
+                    <span class="md:text-2xl text-lg font-bold">
+                        Welcome to
+                    </span>
+                    <span class="block 2xl:text-5xl xl:text-4xl lg:text-3xl sm:text-2xl text-xl mt-2 font-bold">
+                        Education Safari
+                    </span>
+
+
+                </h1>
+                <p class="mt-4 text-[#181818] text-justify lg:text-lg text-sm">
+                    Welcome to Education Safari, registered education consultancy with a global presence with
+                    main offices in Australia, and Nepal. Our primary objective is to offer expert counselling and guidance
+                    to students who aspire to pursue their education in Australia and abroad.
+                </p>
+
+                <p class="mt-4 text-[#181818] text-justify lg:text-lg text-sm">
+                    Our company specializes in providing expert counseling and guidance to students aspiring to pursue
+                    education and migration services in Australia. Additionally, we offer English language classes in
+                    Chitwan, Nepal, enhancing students' linguistic skills for successful international
+                    studies.
+                </p>
+                <div class="mt-12">
+                    <a href="aboutus.html"
+                        class="slide-bg uppercase bg-gradient-to-r from-primary to-secondary text-center text-white  duration-700 delay-50 transition-all ease-in-out py-2 px-6 rounded-md">
+                        View More
+                    </a>
+                </div>
+            </div>
+            <div class="md:order-2 order-1 md:col-span-2">
+                <img class="w-full lg:w-10/12 object-cover mx-auto" src="https://educationsafari.com/assets/hero.png" alt="">
+            </div>
+        </div>
+    </div>
+    
+
+
+
+    
+    <div class="sm:px-10 px-6 bg-white py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto gap-8">
+            <div>
+                <h1 class="2xl:text-5xl xl:text-4xl lg:text-3xl sm:text-2xl text-xl font-semibold text-center text-primary">
+                    Our Services
+                </h1>
+            </div>
+            <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8 mt-12">
+                <div
+                    class="bg-gray-200 hover:-translate-y-3 rounded-2xl p-4 cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75">
+                    <img class="w-36 mx-auto" src="https://educationsafari.com/assets/services/conselling.png" alt="">
+                    <div class="mt-4">
+                        <h1 class="text-primary font-bold sm:text-2xl text-xl text-center">Education Counselling</h1>
+                        <p class="mt-2 text-sm text-justify">
+                            Our experienced team of counsellors is dedicated to understanding the unique needs and
+                            aspirations of each student. We provide personalized counselling sessions to help students
+                            explore suitable courses, institutions, and career pathways in Australia.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-gray-200 hover:-translate-y-3 rounded-2xl p-4 cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75">
+                    <img class="w-36 mx-auto" src="https://educationsafari.com/assets/services/assistant.png" alt="">
+                    <div class="mt-4">
+                        <h1 class="text-primary font-bold sm:text-2xl text-xl text-center">Admission Assistance</h1>
+                        <p class="mt-2 text-sm text-justify">
+                            Navigating the complex admission processes can be daunting for international students. We assist
+                            in preparing and submitting applications to Australian universities and colleges, ensuring that
+                            all necessary documentation is complete and accurate.
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-gray-200 hover:-translate-y-3 rounded-2xl p-4 cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75">
+                    <img class="w-36 mx-auto" src="https://educationsafari.com/assets/services/visa.png" alt="">
+                    <div class="mt-4">
+                        <h1 class="text-primary font-bold sm:text-2xl text-xl text-center">Visa Guidance</h1>
+                        <p class="mt-2 text-sm text-justify">
+                            Securing an Australian student visa is a crucial step in the journey. Our visa experts guide
+                            students through the visa application process, making it as smooth and stress-free as possible.
+                        </p>
+                    </div>
+                </div>
+                <div
+                    class="bg-gray-200 hover:-translate-y-3 rounded-2xl p-4 cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75">
+                    <img class="w-36 mx-auto" src="https://educationsafari.com/assets/services/departure.png" alt="">
+                    <div class="mt-4">
+                        <h1 class="text-primary font-bold sm:text-2xl text-xl text-center">Pre-Departure Support</h1>
+                        <p class="mt-2 text-sm text-justify">
+                            We understand that moving to a new country can be overwhelming. To ease the transition, we
+                            provide pre-departure briefings, helping students with essential information about life in
+                            Australia and preparing them for the new experience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    <div class="sm:px-10 px-6 bg-white py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto gap-8">
+            <div class="bg-primary py-10 px-4 md:px-24 flex flex-wrap items-center justify-between rounded-lg shadow-lg">
+
+                <div>
+                    <h1 class="2xl:text-6xl xl:text-5xl sm:text-4xl text-2xl text-left text-white">
+                        Expert Counselling and Guidance
+                    </h1>
+                    <p class="mt-4 text-white md:text-lg text-left">
+                        Our primary objective is to offer expert counselling and guidance to students who aspire to pursue
+                        their education in Australia and abroad.
+                    </p>
+
+                </div>
+                <div class="mt-8 text-center">
+                    <a href="bookingform.html"
+                        class="slide-bg uppercase bg-gradient-to-r from-secondary to-secondary text-center text-black hover:text-white  duration-700 delay-50 transition-all ease-in-out py-4 px-6 rounded-md">
+                        Consult Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+
+    
+    <div class="bg-white sm:px-10 px-6 py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto">
+            <div>
+                <img class="mx-auto" src="https://educationsafari.com/asset/shape-1.png" alt="">
+                <div class="text-center">
+                    <h1
+                        class="2xl:text-5xl xl:text-4xl lg:text-3xl sm:text-2xl text-xl font-semibold text-center text-primary">
+                        Students' Feedback
+                    </h1>
+                </div>
+            </div>
+            <div class="mt-8">
+                <div class="swiper swiper-container2 w-full mx-auto">
+                    <div class="swiper-wrapper pb-12">
+                                            </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    <div style="background-image: url('images/Australia_bg.jpg')"
+        class="h-[28rem] 2xl:h-[32rem] lg:block hidden  bg-cover bg-fixed  relative">
+    </div>
+    
+
+    
+    <div class="bg-white sm:px-10 px-6 py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto">
+
+            <div class="mt-8">
+                <div class="grid xl:grid-cols-2 items-center gap-8">
+                    <div>
+                        <div class="text-center">
+                            <h1
+                                class="2xl:text-5xl xl:text-4xl lg:text-3xl sm:text-2xl text-xl font-semibold text-center text-primary">
+                                Contact Our Representative
+                            </h1>
+                            <p class="mt-2">
+                                <span>
+                                    We will reply as soon as possible!
+                                </span>
+                                <span class="block mt-2">
+                                    For a quick response, send us your info,
+                                    by filling out the form.
+                                </span>
+
+                            </p>
+                        </div>
+                    </div>
+                    <form action="" method="POST">
+                        <input type="hidden" name="_token" value="Og6Q1K9MkppR4dOPaeMtbtLyWnHPiSUjH716dQnC">                        
+                            <label for="name" class="text-primary text-lg">Full Name</label>
+                            <input type="text" name="name" id="name"
+                                class="w-full rounded-md shadow-md border focus:ring-0  focus:border-primary mt-2 placeholder:text-sm"
+                                placeholder="Enter your name" required value="">
+                        </div>
+                        <div class="mt-4">
+                            <label for="email" class="text-primary text-lg">Email</label>
+                            <input type="email" name="email" id="email"
+                                class="w-full rounded-md shadow-md border focus:ring-0  focus:border-primary mt-2 placeholder:text-sm"
+                                placeholder="Enter your email" required value="">
+                        </div>
+
+                        <div class="mt-4">
+                            <label for="phone" class="text-primary text-lg">Contact Number</label>
+                            <input type="text" name="phone" id="phone"
+                                class="w-full rounded-md shadow-md border focus:ring-0  focus:border-primary mt-2 placeholder:text-sm"
+                                placeholder="Enter your phone phone" required value="">
+                        </div>
+
+                        <div class="mt-4">
+                            <label for="message" class="text-primary text-lg">Message</label>
+                            <textarea name="message" id="message" cols="4" rows="4"
+                                class="w-full rounded-md shadow-md border focus:ring-0  focus:border-primary mt-2 placeholder:text-sm"
+                                placeholder="Enter your message...." required></textarea>
+                        </div>
+
+                        <div class="mt-4 text-center">
+                            <button
+                                class="slide-bg uppercase bg-gradient-to-r from-primary to-secondary text-center text-white  duration-700 delay-50 transition-all ease-in-out py-3 px-4 rounded-md">
+                                <span>Send Message</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    <div class="bg-[#f5f5f5] sm:px-10 px-6 py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto">
+            <div class="text-center">
+                <h1
+                    class="2xl:text-5xl xl:text-4xl lg:text-3xl sm:text-2xl text-xl font-semibold text-center text-primary">
+                    Visit our Office
+                </h1>
+            </div>
+            <div class="mt-8">
+                <div class="grid md:grid-cols-2 w-full  xl:grid-cols-4 gap-8">
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-primary duration-1000 ease-in-out transition-all">
+                            <i class="ri-map-pin-line text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Address</h1>
+                            <p class=" text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                14 Lincoln Avenue Plympton SA 5038, Australia
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-primary duration-1000 ease-in-out transition-all">
+                            <i class="ri-mail-line text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Email Us On</h1>
+                            <p class="text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                info@educationsafari.com
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-primary duration-1000 ease-in-out transition-all">
+                            <i class="ri-phone-fill text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Call Us On</h1>
+                            <p class="text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                0424 640 356
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-primary duration-1000 ease-in-out transition-all">
+                            <i class="ri-hourglass-line text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Opening Hours</h1>
+                            <p class="text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                Mon-Fri: 09:00 AM to 05:00 PM
+                            </p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto mt-10">
+            <div class="text-center">
+                <h1 class="2xl:text-3xl lg:text-2xl text-xl font-semibold text-center text-primary">
+                    Chitwan Office
+                </h1>
+            </div>
+            <div class="mt-8">
+                <div class="grid md:grid-cols-2 w-full  xl:grid-cols-4 gap-8">
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-secondary duration-1000 ease-in-out transition-all">
+                            <i class="ri-map-pin-line text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Address</h1>
+                            <p class=" text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                Narayani Complex, Milan Road, Narayangarh, Chitwan, <br> Nepal
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-secondary duration-1000 ease-in-out transition-all">
+                            <i class="ri-mail-line text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Email Us On</h1>
+                            <p class="text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                chitwan@educationsafari.com
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-secondary duration-1000 ease-in-out transition-all">
+                            <i class="ri-phone-fill text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Call Us On</h1>
+                            <p class="text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                9705095313
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div
+                        class="w-full rounded-md text-center cursor-pointer shadow hover:shadow-lg transition-all duration-500 ease-in-out delay-75 group bg-white flex items-center">
+                        <div
+                            class="w-4/12 py-14 rounded-l-md h-full flex items-center justify-center text-white bg-secondary duration-1000 ease-in-out transition-all">
+                            <i class="ri-hourglass-line text-4xl"></i>
+                        </div>
+                        <div class="w-full">
+                            <h1 class="sm:text-3xl text-xl">Opening Hours</h1>
+                            <p class="text-center text-gray-700 2xl:text-base xl:text-sm sm:text-base text-[10px]">
+                                Sun-Fri: 09:00 AM to 06:00 PM
+                            </p>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+    
+
+    
+    <div class="bg-white sm:px-10 px-6 py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto">
+            <div class="text-center">
+                <h1
+                    class="2xl:text-5xl xl:text-4xl lg:text-3xl sm:text-2xl text-xl font-semibold text-center text-primary">
+                    Recent Post
+                </h1>
+            </div>
+            <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8 mt-8">
+                            </div>
+            <div class="mt-8 text-center">
+                <a href="blogs.html"
+                    class="slide-bg uppercase bg-gradient-to-r from-primary to-secondary text-center text-white  duration-700 delay-50 transition-all ease-in-out py-2 px-6 rounded-md">
+                    View All
+                </a>
+            </div>
+        </div>
+    </div>
+    
+
+    <script>
+        const swiper1 = new Swiper(".swiper-container1", {
+            direction: "horizontal",
+            loop: true,
+            autoplay: {
+                delay: 5000,
+            },
+            on: {
+                slideNextTransitionStart: function() {
+                    // Hide text elements of the previous active slide
+                    $(".swiper-slide-active .animate__animated").hide();
+                },
+                slideNextTransitionEnd: function() {
+                    animateText(this.activeIndex);
+                },
+                slidePrevTransitionStart: function() {
+                    // Hide text elements of the previous active slide
+                    $(".swiper-slide-active .animate__animated").hide();
+                },
+                slidePrevTransitionEnd: function() {
+                    animateText(this.activeIndex);
+                },
+            },
+            navigation: {
+                nextEl: '.swiper-button-forward',
+                prevEl: '.swiper-button-backward',
+            },
+        });
+
+        $(".mytxt").css({
+            'display': 'flex',
+            'align-items': 'center',
+            'justify-content': 'center',
+            'text-align': 'center'
+        });
+
+        function animateText(activeIndex) {
+            $(".mytxt").hide();
+
+            var activeSlide = swiper1.slides[activeIndex];
+            var textElements = $(activeSlide).find(".animate__animated");
+
+            textElements.removeClass(
+                "animate__zoomIn"
+            );
+
+            setTimeout(function() {
+                $(textElements[0]).addClass("animate__zoomIn");
+                textElements.css("display", "block");
+            }, 180);
+        }
+    </script>
+    <script>
+        const swiper2 = new Swiper('.swiper-container2', {
+            direction: 'horizontal',
+            loop: true,
+            slidesPerView: 1,
+            spaceBetween: 10,
+            autoplay: true,
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true
+
+            },
+            breakpoints: {
+                425: {
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                },
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 2,
+                    spaceBetween: 20,
+                },
+                1024: {
+                    slidesPerView: 2,
+                    spaceBetween: 30,
+                },
+                1536: {
+                    slidesPerView: 3,
+                    spaceBetween: 30,
+                }
+            },
+        });
+    </script>
+
+    
+    
+
+    
+    <div class="bg-primary py-12 sm:px-10 px-6">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto ">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-8">
+                <div>
+                    <h1 class="uppercase  md:text-2xl text-xl font-bold text-white">About Company</h1>
+                    <div class="my-2">
+                        <img class="w-32" src="https://educationsafari.com/assets/logo/logo-white.png" alt="">
+                    </div>
+                    <ul class="mt-4">
+                        <li>
+                            <a class="text-gray-200 text-sm text-justify">
+                                Education Safari is a education consultancy with a global presence with
+                                main offices in Australia, and Nepal.
+                            </a>
+                        </li>
+
+                    </ul>
+                    <div class="mt-6">
+
+                        <div class="flex gap-x-4 mt-4">
+                            <a href="https://www.facebook.com/educationsafari" target="_blank" class="group"
+                                title="facebook">
+                                <img class="w-8" src="https://educationsafari.com/assets/facebook.svg" alt="">
+                            </a>
+
+
+
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h1 class="uppercase md:text-2xl text-xl font-bold text-white">Services</h1>
+                    <ul class="mt-4">
+                                                    <li class="mt-2">
+                                <a href="educationcounseling.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Education Counselling
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="admissionassitance.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Admission Assistance
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="visaguidance.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Visa Guidance
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="predepaturesupport.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Pre-Departure Support
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="englishlanguage.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    English Language
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+
+
+
+
+                <div>
+                    <h1 class="uppercase md:text-2xl text-xl font-bold text-white">Contact Us</h1>
+                    <ul class="mt-4">
+                        <h1 class="text-gray-200 text-xl font-bold ">
+                            <span class="border-b-2 py-1">Australia Office</span>
+                        </h1>
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-4">
+                            <i class="ri-map-pin-range-fill"></i>
+                            <span class="hover:text-white text-sm 2xl:text-base">
+                                14 Lincoln Avenue Plympton SA 5038, Australia
+                            </span>
+                        </li>
+
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-2">
+                            <i class="ri-phone-fill"></i>
+                            <div class="text-sm 2xl:text-base">
+                                <span>Telephone :</span>
+                                <span class="hover:text-white">
+                                    08 8472 8260
+                                </span>
+                            </div>
+                        </li>
+
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-2">
+                            <i class="ri-phone-fill"></i>
+                            <div class="text-sm 2xl:text-base">
+                                <span>Mobile phone :</span>
+                                <span class="hover:text-white">
+                                    0424 640 356
+                                </span>
+                            </div>
+                        </li>
+
+
+
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-2">
+                            <i class="ri-mail-fill"></i>
+                            <div class="text-sm 2xl:text-base">
+                                <span>Email :</span>
+                                <span class="hover:text-white">
+                                    info@educationsafari.com
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h1 class="uppercase md:text-2xl text-xl font-bold text-white">Working Hours</h1>
+                    <ul class="mt-4">
+                        <li class="text-gray-200 text-sm 2xl:text-base mt-2">
+                            MONDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            TUESDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            WEDNESDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            THURSDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            FRIDAY: 9 AM to 6 PM
+                        </li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <div class="sm:px-10 px-6 bg-primary py-4 border-t">
+        <div
+            class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto lg:flex items-center justify-between text-center">
+            <p class="2xl:text-base md:text-sm text-xs text-gray-100">
+                Copyright &copy; 2025
+                <span class="font-bold text-white">
+                    Education Safari
+                </span> All rights reserved
+            </p>
+            <p class="2xl:text-base md:text-sm text-xs mt-4 lg:mt-0 text-gray-100">
+                Powered by
+                <a href="https://bitmapitsolution.com/" target="_blank" class="font-bold hover:underline text-white">
+                    Bitmap I.T. Solution Pvt. Ltd.
+                </a>
+            </p>
+        </div>
+    </div>
+    
+
+    
+    <div class="fixed right-3 bottom-8  text-3xl z-50" onclick="gototop()" id="upbutton">
+        <button class="bg-secondary text-white h-9 w-10 mr-1 rounded">
+            <i class="ri-arrow-up-s-line"></i>
+        </button>
+    </div>
+    
+
+    
+
+    
+    <script>
+        function showNavItem() {
+            if (document.getElementById('navItems').style.display == 'block') {
+                document.getElementById('navItems').style.display = 'none';
+            } else {
+                document.getElementById('navItems').style.display = 'block';
+            }
+        }
+    </script>
+
+
+    <script>
+        // Desktop Navbar Animation & Go To Top
+        var upbutton = document.getElementById('upbutton');
+        var bignav = document.getElementById('bignav');
+        var desktopLogo = document.getElementById('desktopLogo');
+        upbutton.style.display = 'none';
+        window.onscroll = function() {
+            scrollFunction();
+        }
+
+        function scrollFunction() {
+            if (window.scrollY > 30) {
+                bignav.style.background = 'white';
+                bignav.style.boxShadow = '0px 2px 8px #80808059';
+                bignav.classList.add("animate__fadeInDown");
+                desktopLogo.style.width = '100px';
+                desktopLogo.style.transition = '0.3s';
+            } else {
+                bignav.style.background = 'none';
+                bignav.style.boxShadow = 'none';
+                bignav.classList.remove("animate__fadeInDown");
+                desktopLogo.style.width = '176px';
+                desktopLogo.style.transition = '0.3s';
+            }
+
+            if (window.scrollY > 200) {
+                upbutton.style.display = 'block';
+            } else {
+                upbutton.style.display = 'none';
+
+            }
+        }
+
+        function gototop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+
+</html>

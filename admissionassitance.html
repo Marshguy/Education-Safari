@@ -1,0 +1,1113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Education Safari</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="icon" href="https://educationsafari.com/assets/favicon/favicon.ico">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/themes/blitzer/jquery-ui.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/themes/blitzer/theme.min.css">
+
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;800&display=swap" rel="stylesheet">
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="preload" as="style" href="https://educationsafari.com/build/assets/app-cedc3332.css" /><link rel="modulepreload" href="https://educationsafari.com/build/assets/app-41fd92b1.js" /><link rel="stylesheet" href="https://educationsafari.com/build/assets/app-cedc3332.css" /><script type="module" src="https://educationsafari.com/build/assets/app-41fd92b1.js"></script>    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.13.2/jquery-ui.min.js"></script>
+
+
+
+    <style>
+        .custom-group:hover .custom {
+            display: block;
+        }
+
+        .slide-bg:hover,
+        .slide-bg:focus {
+            box-shadow: inset 14em 0 0 0 var(--hover);
+        }
+
+        .slide-bg {
+            --hover: #0d4d74;
+        }
+
+        .button:active,
+        .button.is-checked {
+            color: white;
+            font-size: 700;
+            border-radius: 6px;
+            box-shadow: 4px;
+            background: rgb(224, 89, 35);
+            background: linear-gradient(81deg, rgba(224, 89, 35, 1) 50%, rgba(250, 176, 146, 1) 100%);
+        }
+
+        .button.is-checked {
+            color: white;
+            text-shadow: 0 -1px hsla(0, 0%, 0%, 0.8);
+        }
+
+        .button:active {
+            box-shadow: inset 0 1px 10px hsla(0, 0%, 0%, 0.8);
+        }
+
+        .element-item {
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body class="font-[Lato]">
+    
+    <div class="bg-primary py-2 md:px-6 px-2 hidden sm:block">
+        <div class="2xl:max-w-[1700px] xl:max-w-[1300px] w-full mx-auto md:flex items-center justify-between">
+            <div class="sm:flex items-center sm:justify-center lg:justify-start gap-x-8">
+                <div class="flex items-center justify-center sm:justify-start gap-x-2 text-white">
+                    <i class="ri-time-line"></i>
+                    <p class="text-sm">Mon-Fri 9:00-18:00</p>
+                </div>
+
+                <div class="flex items-center justify-center sm:justify-start gap-x-2 text-white">
+                    <i class="ri-phone-line"></i>
+                    <p>
+                        <a href="tel:+0424640356" class="text-sm">0424 640 356</a>
+
+                    </p>
+                </div>
+
+
+                <div class="flex items-center justify-center sm:justify-start gap-x-2 text-white">
+                    <i class="ri-mail-line"></i>
+                    <p>
+                        <a href="mailto:hr@educationsafari.com" class="text-sm">info@educationsafari.com</a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="hidden lg:block">
+                <div class="flex gap-x-4">
+                    <a href="https://www.facebook.com/educationsafari" target="_blank" class="group" title="facebook">
+                        <img class="w-6" src="https://educationsafari.com/assets/facebook.svg" alt="">
+                    </a>
+
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    
+    <nav class="bg-white shadow-md py-2 sm:px-6 hidden xl:block sticky top-0 z-50 animate__animated" id="bignav">
+        <div class="2xl:max-w-[1700px] xl:max-w-[1300px] w-full mx-auto flex items-center justify-between">
+            <a href="index.html">
+                <img class="w-36" id="desktopLogo" src="https://educationsafari.com/assets/logo/logo.png" alt="">
+            </a>
+            <div>
+                <ul class="flex items-center gap-x-8">
+                    <li
+                        class="relative group 2xl:text-lg hover:text-primary ">
+                        <a href="index.html" class="flex items-center gap-x-1">
+                            <i class="ri-home-8-fill"></i>
+                            <span> Home</span>
+                        </a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    <li
+                        class="  relative group 2xl:text-lg hover:text-primary ">
+                        <a href="aboutus.html">About Us</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                                        <li
+                        class="group 2xl:text-lg p-2 rounded relative  text-primary ">
+                        <a href="">
+                            <p class=" flex items-center hover:text-primary">
+                                <span>Services</span>
+                                <i class="ri-arrow-drop-down-fill text-2xl"></i>
+                            </p>
+                        </a>
+                        <ul
+                            class="absolute top-10 text-black cursor-pointer border bg-white  w-56 pb-2 hidden group-hover:block">
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="educationcounseling.html">
+                                        <p>
+                                            Education Counselling
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2  bg-gray-100 text-primary ">
+                                    <a href="admissionassitance.html">
+                                        <p>
+                                            Admission Assistance
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="visaguidance.html">
+                                        <p>
+                                            Visa Guidance
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="predepaturesupport.html">
+                                        <p>
+                                            Pre-Departure Support
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                            <li
+                                    class="pl-4 relative custom-group  hover:bg-gray-100 hover:text-primary py-2  mt-2 ">
+                                    <a href="englishlanguage.html">
+                                        <p>
+                                            English Language
+                                        </p>
+                                    </a>
+
+                                </li>
+                                                    </ul>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="studyabroad.html">Study Abroad</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    
+
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="blogs.html">Blogs</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="gallery.html">Gallery</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+
+                    <li
+                        class="group 2xl:text-lg relative hover:text-primary ">
+                        <a href="contactus.html">Contact Us</a>
+                        <div class="absolute h-[3px] w-[0%] group-hover:w-[100%] bg-primary duration-500">
+                        </div>
+                    </li>
+                    <li>
+                        <a href="bookingform.html"
+                            class="slide-bg uppercase bg-gradient-to-r from-secondary to-secondary text-center text-black hover:text-white  duration-700 delay-50 transition-all ease-in-out py-4 px-6 rounded-md">
+                            Consult Now
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+
+    
+    <nav class="px-2 xl:hidden bg-white shadow-md py-2 sticky top-0 z-50">
+        <div class="flex items-center justify-between w-full">
+            <a href="index.html">
+                <img class="sm:w-36 w-32" id="mobileLogo" src="https://educationsafari.com/assets/logo/logo.png" alt="">
+            </a>
+            <button class="bg-primary py-1 px-3 rounded-md text-white" onclick="showNavItem()">
+                <i class="ri-menu-fill text-xl"></i>
+            </button>
+        </div>
+        <ul class="pl-2 hidden" id="navItems">
+            <a href="index.html">
+
+                <li
+                    class="text-lg mt-2 flex items-center gap-x-1 ">
+                    <i class="ri-home-8-fill"></i>
+                    <span>Home</span>
+                </li>
+            </a>
+
+            <a href="aboutus.html">
+                <li class="text-lg mt-2  ">About Us</li>
+            </a>
+
+            <li class="group mt-2  text-primary ">
+                <a href="" class="text-lg flex items-center">
+                    <span>Services</span>
+                    <i class="ri-arrow-drop-down-fill text-2xl"></i>
+                </a>
+                <ul class="bg-gray-100 text-black w-full  py-2  rounded  hidden group-hover:block">
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="educationcounseling.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Education Counselling
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group  bg-gray-100 text-primary ">
+                            <a href="admissionassitance.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Admission Assistance
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="visaguidance.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Visa Guidance
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="predepaturesupport.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    Pre-Departure Support
+                                </p>
+
+                            </a>
+
+                        </li>
+                                            <li
+                            class="pl-4 custom-group ">
+                            <a href="englishlanguage.html"
+                                class="flex items-center justify-between mt-2">
+                                <p class="hover:bg-gray-200">
+                                    English Language
+                                </p>
+
+                            </a>
+
+                        </li>
+                                    </ul>
+            </li>
+
+            <a href="studyabroad.html">
+                <li class="text-lg mt-2  ">Study Abroad</li>
+            </a>
+
+            
+
+            <a href="blogs.html">
+                <li class="text-lg mt-2  ">Blogs</li>
+            </a>
+
+            <a href="gallery.html">
+                <li class="text-lg mt-2  ">Gallery</li>
+            </a>
+
+            <a href="contactus.html">
+                <li class="text-lg mt-2  ">Contact Us</li>
+            </a>
+
+            <a href="bookingform.html">
+                <li
+                    class="mt-2 inline-block slide-bg uppercase bg-gradient-to-r from-secondary to-secondary text-center text-black hover:text-white  duration-700 delay-50 transition-all ease-in-out py-2 px-4 rounded-md">
+                    Consult Now
+                </li>
+            </a>
+        </ul>
+    </nav>
+    
+
+            <div style="background-image: url('https://educationsafari.com/assets/small-banner.jpg')"
+        class="bg-cover bg-center h-28 md:h-80 2xl:h-96  relative">
+        <div class="absolute inset-0 bg-black bg-opacity-70 text-white flex items-center sm:px-10 px-6">
+            <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto">
+                <h1 class="md:text-3xl sm:text-2xl text-xl">Admission Assistance</h1>
+            </div>
+        </div>
+    </div>
+    <div class="bg-white sm:px-10 px-6 py-12">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto">
+            <div class="grid lg:grid-cols-4 gap-8 mt-8">
+                <div class="lg:col-span-3 lg:order-1 order-2">
+                    <img class="w-full" src="https://educationsafari.com/img/service/education-min_1691595265.jpg" alt="">
+                    <div class="mt-8">
+                        <h1 class="md:text-3xl sm:text-2xl text-xl">Admission Assistance</h1>
+                        <div class="text-justify mt-8 text-lg">
+                            <p>
+                                <p>Navigating the complex admission processes can be daunting for international students. We assist in preparing and submitting applications to Australian universities and colleges, ensuring that all necessary documentation is complete and accurate.</p>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:order-2 order-1">
+                    <h4 class="bg-primary text-white text-center text-lg p-2 rounded">
+                        Services
+                    </h4>
+                    <div class="mt-8">
+                        <ul>
+                                                            <a href="educationcounseling.html">
+                                    <li
+                                        class="mt-2 hover:text-secondary border-b p-2 rounded flex items-center justify-between ">
+                                        <span>Education Counselling</span>
+                                        <i class="ri-arrow-drop-right-line"></i>
+                                    </li>
+                                </a>
+                                                            <a href="admissionassitance.html">
+                                    <li
+                                        class="mt-2 hover:text-secondary border-b p-2 rounded flex items-center justify-between  bg-primary text-white ">
+                                        <span>Admission Assistance</span>
+                                        <i class="ri-arrow-drop-right-line"></i>
+                                    </li>
+                                </a>
+                                                            <a href="visaguidance.html">
+                                    <li
+                                        class="mt-2 hover:text-secondary border-b p-2 rounded flex items-center justify-between ">
+                                        <span>Visa Guidance</span>
+                                        <i class="ri-arrow-drop-right-line"></i>
+                                    </li>
+                                </a>
+                                                            <a href="predepaturesupport.html">
+                                    <li
+                                        class="mt-2 hover:text-secondary border-b p-2 rounded flex items-center justify-between ">
+                                        <span>Pre-Departure Support</span>
+                                        <i class="ri-arrow-drop-right-line"></i>
+                                    </li>
+                                </a>
+                                                            <a href="englishlanguage.html">
+                                    <li
+                                        class="mt-2 hover:text-secondary border-b p-2 rounded flex items-center justify-between ">
+                                        <span>English Language</span>
+                                        <i class="ri-arrow-drop-right-line"></i>
+                                    </li>
+                                </a>
+                                                    </ul>
+                        
+
+                        <div class="mt-8 lg:block hidden">
+                            <div class="bg-white shadow-md drop-shadow-md rounded-b-lg">
+                                <div class="bg-primary p-8">
+                                    <h1 class="text-white text-center text-2xl">
+                                        Fill the form below
+                                    </h1>
+                                </div>
+                                <div class="py-4 px-3">
+                                    <form action="" method="POST" autocomplete="off">
+                                        <input type="hidden" name="_token" value="w5ckHvrJer9TXpth9yA2Ivg8xgYK8n3Ei27pJcMh">                                        <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-x-8 gap-y-2">
+                                            <div>
+                                                <label for="name" class="text-sm">
+                                                    Full Name <span class="text-red-500">*</span></label>
+                                                <label class="relative block mt-2">
+                                                    <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                                        <i class="ri-user-line text-primary"></i>
+                                                    </span>
+                                                    <input type="text" name="name" id="name"
+                                                        value=""
+                                                        class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                                        placeholder="Enter your full name">
+                                                </label>
+                                                                                            </div>
+                                            <div>
+                                                <label for="email" class="text-sm">Email <span
+                                                        class="text-red-500">*</span></label>
+                                                <label class="relative block mt-2">
+                                                    <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                                        <i class="ri-mail-line text-primary"></i>
+                                                    </span>
+                                                    <input type="email" name="email" id="email"
+                                                        value=""
+                                                        class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                                        placeholder="Enter email">
+                                                </label>
+                                                                                            </div>
+
+                                        </div>
+                                        <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-x-8 gap-y-2 mt-2">
+                                            <div>
+                                                <label for="phone" class="text-sm">Phone <span
+                                                        class="text-red-500">*</span></label>
+                                                <label class="relative block mt-2">
+                                                    <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                                        <i class="ri-phone-line text-primary"></i>
+                                                    </span>
+                                                    <input type="text" name="phone" id="phone"
+                                                        value=""
+                                                        class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                                        placeholder="Enter phone">
+                                                </label>
+                                                                                            </div>
+
+                                            <div>
+                                                <label for="service" class="text-sm">Service <span
+                                                        class="text-red-500">*</span></label>
+                                                <label class="relative block mt-2">
+                                                    <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                                        <i class="ri-service-line text-primary"></i>
+                                                    </span>
+                                                    <select name="service" id="service"
+                                                        class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm">
+                                                                                                                    <option value="Education Counselling"
+                                                                >
+                                                                Education Counselling
+                                                            </option>
+                                                                                                                    <option value="Admission Assistance"
+                                                                 selected >
+                                                                Admission Assistance
+                                                            </option>
+                                                                                                                    <option value="Visa Guidance"
+                                                                >
+                                                                Visa Guidance
+                                                            </option>
+                                                                                                                    <option value="Pre-Departure Support"
+                                                                >
+                                                                Pre-Departure Support
+                                                            </option>
+                                                                                                                    <option value="English Language"
+                                                                >
+                                                                English Language
+                                                            </option>
+                                                                                                            </select>
+                                                </label>
+                                                                                            </div>
+                                        </div>
+
+
+                                        <div class="sm:flex lg:block gap-x-8 gap-y-2 mt-2">
+                                            <div class="sm:flex-1">
+                                                <label for="date" class="text-sm">What date and time work best for you?
+                                                    <span class="text-red-500">*</span></label>
+                                                <label class="relative block mt-2">
+                                                    <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                                        <i class="ri-calendar-2-line text-primary"></i>
+                                                    </span>
+                                                    <input type="text" name="date" id="date"
+                                                        value="2025-04-11" readonly
+                                                        class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                                        placeholder="Select date">
+                                                </label>
+                                            </div>
+
+                                            <div class="sm:flex-1 sm:mt-0 mt-2 lg:mt-2">
+                                                <label id="time-label" class="text-sm" for="time">Select Time <span
+                                                        class="text-red-500">*</span></label>
+                                                <div class="grid grid-cols-2 xs:grid-cols-3 gap-2"
+                                                    id="time-slots-container">
+                                                                                                            <label for="10:45 AM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="10:45 AM"
+                                                                name="time" value="10:45 AM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">10:45 AM</span>
+                                                        </label>
+                                                                                                            <label for="11:45 AM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="11:45 AM"
+                                                                name="time" value="11:45 AM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">11:45 AM</span>
+                                                        </label>
+                                                                                                            <label for="12:45 PM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="12:45 PM"
+                                                                name="time" value="12:45 PM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">12:45 PM</span>
+                                                        </label>
+                                                                                                            <label for="01:45 PM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="01:45 PM"
+                                                                name="time" value="01:45 PM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">01:45 PM</span>
+                                                        </label>
+                                                                                                            <label for="02:45 PM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="02:45 PM"
+                                                                name="time" value="02:45 PM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">02:45 PM</span>
+                                                        </label>
+                                                                                                            <label for="03:45 PM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="03:45 PM"
+                                                                name="time" value="03:45 PM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">03:45 PM</span>
+                                                        </label>
+                                                                                                            <label for="04:45 PM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="04:45 PM"
+                                                                name="time" value="04:45 PM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">04:45 PM</span>
+                                                        </label>
+                                                                                                            <label for="05:45 PM"
+                                                            class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                            <input type="radio" id="05:45 PM"
+                                                                name="time" value="05:45 PM"
+                                                                class="hidden time-slot-input">
+                                                            <span class="text-sm">05:45 PM</span>
+                                                        </label>
+                                                                                                    </div>
+                                                                                                <p id="time-slot-message" class="hidden text-red-500 mt-4">
+                                                    Time slots are not available on Saturdays.
+                                                </p>
+                                            </div>
+                                        </div>
+
+                                        <div class="mt-2">
+                                            <label for="message">Message<span class="text-red-500">*</span></label>
+                                            <textarea name="message" id="message" rows="5"
+                                                class="mt-2 placeholder:text-slate-400 bg-white w-full border border-slate-300 rounded-md shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                                placeholder="Your message here.."></textarea>
+                                                                                    </div>
+                                        <div class="mt-8 flex justify-center">
+
+                                            <button type="submit"
+                                                class="relative bg-secondary group py-4 px-8 border border-white text-white rounded">
+                                                <span class="relative z-10 font-medium">Submit</span>
+                                                <div
+                                                    class="bg-transparent group-hover:bg-primary rounded absolute inset-0 h-full w-full transform scale-x-0 origin-left  duration-500 ease-in-out group-hover:scale-x-100 transition-all">
+                                                </div>
+                                            </button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 lg:hidden">
+                <div class="bg-white shadow-md drop-shadow-md rounded-b-lg">
+                    <div class="bg-primary p-8">
+                        <h1 class="text-white text-center text-2xl">
+                            Fill the form below
+                        </h1>
+                    </div>
+                    <div class="py-4 px-3">
+                        <form action="" method="POST" autocomplete="off">
+                            <input type="hidden" name="_token" value="w5ckHvrJer9TXpth9yA2Ivg8xgYK8n3Ei27pJcMh">                            <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-x-8 gap-y-2">
+                                <div>
+                                    <label for="name" class="text-sm">
+                                        Full Name <span class="text-red-500">*</span></label>
+                                    <label class="relative block mt-2">
+                                        <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                            <i class="ri-user-line text-primary"></i>
+                                        </span>
+                                        <input type="text" name="name" id="name" value=""
+                                            class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                            placeholder="Enter your full name">
+                                    </label>
+                                                                    </div>
+                                <div>
+                                    <label for="email" class="text-sm">Email <span
+                                            class="text-red-500">*</span></label>
+                                    <label class="relative block mt-2">
+                                        <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                            <i class="ri-mail-line text-primary"></i>
+                                        </span>
+                                        <input type="email" name="email" id="email" value=""
+                                            class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                            placeholder="Enter email">
+                                    </label>
+                                                                    </div>
+
+                            </div>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-1 gap-x-8 gap-y-2 mt-2">
+                                <div>
+                                    <label for="phone" class="text-sm">Phone <span
+                                            class="text-red-500">*</span></label>
+                                    <label class="relative block mt-2">
+                                        <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                            <i class="ri-phone-line text-primary"></i>
+                                        </span>
+                                        <input type="text" name="phone" id="phone" value=""
+                                            class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                            placeholder="Enter phone">
+                                    </label>
+                                                                    </div>
+
+                                <div>
+                                    <label for="service" class="text-sm">Service <span
+                                            class="text-red-500">*</span></label>
+                                    <label class="relative block mt-2">
+                                        <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                            <i class="ri-service-line text-primary"></i>
+                                        </span>
+                                        <select name="service" id="service"
+                                            class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm">
+                                                                                            <option value="Education Counselling"
+                                                    >
+                                                    Education Counselling
+                                                </option>
+                                                                                            <option value="Admission Assistance"
+                                                     selected >
+                                                    Admission Assistance
+                                                </option>
+                                                                                            <option value="Visa Guidance"
+                                                    >
+                                                    Visa Guidance
+                                                </option>
+                                                                                            <option value="Pre-Departure Support"
+                                                    >
+                                                    Pre-Departure Support
+                                                </option>
+                                                                                            <option value="English Language"
+                                                    >
+                                                    English Language
+                                                </option>
+                                                                                    </select>
+                                    </label>
+                                                                    </div>
+                            </div>
+
+
+                            <div class="sm:flex lg:block gap-x-8 gap-y-2 mt-2">
+                                <div class="sm:flex-1">
+                                    <label for="date" class="text-sm">What date and time work best for you?
+                                        <span class="text-red-500">*</span></label>
+                                    <label class="relative block mt-2">
+                                        <span class="absolute inset-y-0 right-0 flex items-center pr-2">
+                                            <i class="ri-calendar-2-line text-primary"></i>
+                                        </span>
+                                        <input type="text" name="date" id="date" value="2025-04-11"
+                                            readonly
+                                            class="placeholder:text-slate-400 block bg-white w-full border border-slate-300 rounded-md py-2 shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                            placeholder="Select date">
+                                    </label>
+                                </div>
+
+                                <div class="sm:flex-1 sm:mt-0 mt-2 lg:mt-2">
+                                    <label id="time-label" class="text-sm" for="time">Select Time <span
+                                            class="text-red-500">*</span></label>
+                                    <div class="grid grid-cols-2 xs:grid-cols-3 gap-2" id="time-slots-container">
+                                                                                    <label for="10:45 AM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="10:45 AM" name="time"
+                                                    value="10:45 AM" class="hidden time-slot-input">
+                                                <span class="text-sm">10:45 AM</span>
+                                            </label>
+                                                                                    <label for="11:45 AM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="11:45 AM" name="time"
+                                                    value="11:45 AM" class="hidden time-slot-input">
+                                                <span class="text-sm">11:45 AM</span>
+                                            </label>
+                                                                                    <label for="12:45 PM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="12:45 PM" name="time"
+                                                    value="12:45 PM" class="hidden time-slot-input">
+                                                <span class="text-sm">12:45 PM</span>
+                                            </label>
+                                                                                    <label for="01:45 PM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="01:45 PM" name="time"
+                                                    value="01:45 PM" class="hidden time-slot-input">
+                                                <span class="text-sm">01:45 PM</span>
+                                            </label>
+                                                                                    <label for="02:45 PM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="02:45 PM" name="time"
+                                                    value="02:45 PM" class="hidden time-slot-input">
+                                                <span class="text-sm">02:45 PM</span>
+                                            </label>
+                                                                                    <label for="03:45 PM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="03:45 PM" name="time"
+                                                    value="03:45 PM" class="hidden time-slot-input">
+                                                <span class="text-sm">03:45 PM</span>
+                                            </label>
+                                                                                    <label for="04:45 PM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="04:45 PM" name="time"
+                                                    value="04:45 PM" class="hidden time-slot-input">
+                                                <span class="text-sm">04:45 PM</span>
+                                            </label>
+                                                                                    <label for="05:45 PM"
+                                                class="time-slot mt-2 flex items-center justify-center border rounded p-2 cursor-pointer hover:bg-primary hover:text-white">
+                                                <input type="radio" id="05:45 PM" name="time"
+                                                    value="05:45 PM" class="hidden time-slot-input">
+                                                <span class="text-sm">05:45 PM</span>
+                                            </label>
+                                                                            </div>
+                                                                        <p id="time-slot-message" class="hidden text-red-500 mt-4">
+                                        Time slots are not available on Saturdays.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="mt-2">
+                                <label for="message">Message<span class="text-red-500">*</span></label>
+                                <textarea name="message" id="message" rows="5"
+                                    class="mt-2 placeholder:text-slate-400 bg-white w-full border border-slate-300 rounded-md shadow-sm focus:outline-none focus:border-secondary focus:ring-secondary focus:ring-1 text-sm"
+                                    placeholder="Your message here.."></textarea>
+                                                            </div>
+                            <div class="mt-8 flex justify-center">
+
+                                <button type="submit"
+                                    class="relative bg-secondary group py-4 px-8 border border-white text-white rounded">
+                                    <span class="relative z-10 font-medium">Submit</span>
+                                    <div
+                                        class="bg-transparent group-hover:bg-primary rounded absolute inset-0 h-full w-full transform scale-x-0 origin-left  duration-500 ease-in-out group-hover:scale-x-100 transition-all">
+                                    </div>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $("#date").datepicker({
+                dateFormat: 'yy-mm-dd',
+                showOtherMonths: true,
+                selectOtherMonths: true,
+                showButtonPanel: true,
+                minDate: 0,
+            });
+            $(document).on('click', '.ui-datepicker-current', function() {
+                var currentDate = new Date();
+                var formattedDate = $.datepicker.formatDate('yy-mm-dd', currentDate);
+                $("#date").val(formattedDate).trigger('change');
+                $("#date").datepicker("hide");
+            });
+        });
+
+
+        $('.time-slot').hide();
+        $(document).ready(function() {
+            // Event listener for date change
+            $('#date').on('change', function() {
+                var selectedDate = new Date($(this).val());
+
+                // Get current date and time
+                var currentDate = new Date();
+                var currentDateString = currentDate.toISOString().split('T')[0];
+                var currentTimeString = currentDate.getHours() + ':' + currentDate.getMinutes();
+
+                // Get the day of the week (0 for Sunday, 6 for Saturday)
+                var selectedDayOfWeek = selectedDate.toLocaleDateString('en-US', {
+                    weekday: 'long'
+                });
+
+                // Get the month name
+                var monthNames = ["January", "February", "March", "April", "May", "June",
+                    "July", "August", "September", "October", "November", "December"
+                ];
+                var monthName = monthNames[selectedDate.getMonth()];
+
+                // Get the day of the month and format it to two digits
+                var dayOfMonth = ("0" + selectedDate.getDate()).slice(-2);
+                // Update the time label with the month name, day of the week, and day of the month
+                $('#time-label').text(selectedDayOfWeek + ", " + monthName + " " + dayOfMonth);
+
+                // Show all time slots initially
+                $('.time-slot').show();
+                $('#time-slot-message').hide();
+
+                if (selectedDate.toISOString().split('T')[0] === currentDateString) {
+                    // Hide past time slots if selected date is current date
+                    $('.time-slot').each(function() {
+                        var timeSlot = $(this).find('input').attr('id');
+                        // Convert time slot and current time to Date objects for comparison
+                        var timeSlotDate = new Date('2000-01-01 ' + timeSlot);
+                        var currentTimeDate = new Date('2000-01-01 ' + currentTimeString);
+
+                        // Compare the time slots with the current time
+                        if (timeSlotDate <= currentTimeDate) {
+                            $(this).hide();
+                        }
+                    });
+                }
+            });
+
+            // Trigger change event initially to handle the selected date
+            $('#date').trigger('change');
+        });
+    </script>
+
+    <script>
+        $(document).ready(function() {
+            $('.time-slot-input').change(function() {
+                $('.time-slot-input').parent().removeClass('bg-primary text-white');
+
+                if ($(this).prop('checked')) {
+                    $(this).parent().addClass('bg-primary text-white');
+                }
+            });
+        });
+    </script>
+
+    
+    <div class="bg-primary py-12 sm:px-10 px-6">
+        <div class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto ">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-8">
+                <div>
+                    <h1 class="uppercase  md:text-2xl text-xl font-bold text-white">About Company</h1>
+                    <div class="my-2">
+                        <img class="w-32" src="https://educationsafari.com/assets/logo/logo-white.png" alt="">
+                    </div>
+                    <ul class="mt-4">
+                        <li>
+                            <a class="text-gray-200 text-sm text-justify">
+                                Education Safari is a education consultancy with a global presence with
+                                main offices in Australia, and Nepal.
+                            </a>
+                        </li>
+
+                    </ul>
+                    <div class="mt-6">
+
+                        <div class="flex gap-x-4 mt-4">
+                            <a href="https://www.facebook.com/educationsafari" target="_blank" class="group"
+                                title="facebook">
+                                <img class="w-8" src="https://educationsafari.com/assets/facebook.svg" alt="">
+                            </a>
+
+
+
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h1 class="uppercase md:text-2xl text-xl font-bold text-white">Services</h1>
+                    <ul class="mt-4">
+                                                    <li class="mt-2">
+                                <a href="educationcounseling.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Education Counselling
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="admissionassitance.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Admission Assistance
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="visaguidance.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Visa Guidance
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="predepaturesupport.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    Pre-Departure Support
+                                </a>
+                            </li>
+                                                    <li class="mt-2">
+                                <a href="englishlanguage.html"
+                                    class="text-gray-200 hover:text-white hover:underline text-sm 2xl:text-base">
+                                    English Language
+                                </a>
+                            </li>
+                                            </ul>
+                </div>
+
+
+
+
+                <div>
+                    <h1 class="uppercase md:text-2xl text-xl font-bold text-white">Contact Us</h1>
+                    <ul class="mt-4">
+                        <h1 class="text-gray-200 text-xl font-bold ">
+                            <span class="border-b-2 py-1">Australia Office</span>
+                        </h1>
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-4">
+                            <i class="ri-map-pin-range-fill"></i>
+                            <span class="hover:text-white text-sm 2xl:text-base">
+                                14 Lincoln Avenue Plympton SA 5038, Australia
+                            </span>
+                        </li>
+
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-2">
+                            <i class="ri-phone-fill"></i>
+                            <div class="text-sm 2xl:text-base">
+                                <span>Telephone :</span>
+                                <span class="hover:text-white">
+                                    08 8472 8260
+                                </span>
+                            </div>
+                        </li>
+
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-2">
+                            <i class="ri-phone-fill"></i>
+                            <div class="text-sm 2xl:text-base">
+                                <span>Mobile phone :</span>
+                                <span class="hover:text-white">
+                                    0424 640 356
+                                </span>
+                            </div>
+                        </li>
+
+
+
+                        <li class="text-gray-200 flex items-center gap-x-3 mt-2">
+                            <i class="ri-mail-fill"></i>
+                            <div class="text-sm 2xl:text-base">
+                                <span>Email :</span>
+                                <span class="hover:text-white">
+                                    info@educationsafari.com
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h1 class="uppercase md:text-2xl text-xl font-bold text-white">Working Hours</h1>
+                    <ul class="mt-4">
+                        <li class="text-gray-200 text-sm 2xl:text-base mt-2">
+                            MONDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            TUESDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            WEDNESDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            THURSDAY: 9 AM to 6 PM
+                        </li>
+
+                        <li class="text-gray-200 mt-2 text-sm 2xl:text-base">
+                            FRIDAY: 9 AM to 6 PM
+                        </li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <div class="sm:px-10 px-6 bg-primary py-4 border-t">
+        <div
+            class="2xl:max-w-[1650px] xl:max-w-[1250px] w-full mx-auto lg:flex items-center justify-between text-center">
+            <p class="2xl:text-base md:text-sm text-xs text-gray-100">
+                Copyright &copy; 2025
+                <span class="font-bold text-white">
+                    Education Safari
+                </span> All rights reserved
+            </p>
+            <p class="2xl:text-base md:text-sm text-xs mt-4 lg:mt-0 text-gray-100">
+                Powered by
+                <a href="https://bitmapitsolution.com/" target="_blank" class="font-bold hover:underline text-white">
+                    Bitmap I.T. Solution Pvt. Ltd.
+                </a>
+            </p>
+        </div>
+    </div>
+    
+
+    
+    <div class="fixed right-3 bottom-8  text-3xl z-50" onclick="gototop()" id="upbutton">
+        <button class="bg-secondary text-white h-9 w-10 mr-1 rounded">
+            <i class="ri-arrow-up-s-line"></i>
+        </button>
+    </div>
+    
+
+    
+
+    
+    <script>
+        function showNavItem() {
+            if (document.getElementById('navItems').style.display == 'block') {
+                document.getElementById('navItems').style.display = 'none';
+            } else {
+                document.getElementById('navItems').style.display = 'block';
+            }
+        }
+    </script>
+
+
+    <script>
+        // Desktop Navbar Animation & Go To Top
+        var upbutton = document.getElementById('upbutton');
+        var bignav = document.getElementById('bignav');
+        var desktopLogo = document.getElementById('desktopLogo');
+        upbutton.style.display = 'none';
+        window.onscroll = function() {
+            scrollFunction();
+        }
+
+        function scrollFunction() {
+            if (window.scrollY > 30) {
+                bignav.style.background = 'white';
+                bignav.style.boxShadow = '0px 2px 8px #80808059';
+                bignav.classList.add("animate__fadeInDown");
+                desktopLogo.style.width = '100px';
+                desktopLogo.style.transition = '0.3s';
+            } else {
+                bignav.style.background = 'none';
+                bignav.style.boxShadow = 'none';
+                bignav.classList.remove("animate__fadeInDown");
+                desktopLogo.style.width = '176px';
+                desktopLogo.style.transition = '0.3s';
+            }
+
+            if (window.scrollY > 200) {
+                upbutton.style.display = 'block';
+            } else {
+                upbutton.style.display = 'none';
+
+            }
+        }
+
+        function gototop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+    </script>
+</body>
+
+</html>
